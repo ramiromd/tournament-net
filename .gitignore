@@ -1,0 +1,56 @@
+# Visual Studio 2015/2017/2019/2022 cache
+.vs/
+
+# Entity Framework
+Migrations/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Mono auto generated files
+mono_crash.*
+
+# ReSharper is a .NET coding add-in
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# Build log
+*.log
+
+# Docker
+.dockerignore
+
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Local Config
+appsettings.Development.json
+appsettings.Local.json
+*.usersecrets
+secrets.json
+
+# Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# OS Files
+.DS_Store
+Thumbs.db
